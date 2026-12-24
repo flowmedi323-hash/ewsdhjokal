@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Alex Morgan — designer and front-end developer portfolio."
+    />
+    <title>Alex Morgan — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Back to top">AM<span>.</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Let’s talk</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Available for new projects</p>
+          <h1 id="hero-title">I design and build <em>digital experiences.</em></h1>
+          <p class="hero-intro">
+            Independent designer &amp; front-end developer crafting thoughtful,
+            useful products for ambitious brands.
+          </p>
+          <a class="text-link" href="#work">Explore selected work <span>↘</span></a>
+        </div>
+        <div class="hero-art" aria-label="Abstract portfolio artwork">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orb orb-main"></div>
+          <div class="orb orb-small"></div>
+          <p>Design<br />&amp; Code</p>
+        </div>
+      </section>
+
+      <section class="work" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="section-number">01</p>
+          <h2 id="work-title">Selected work</h2>
+          <p>2024 — 2026</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project project-large">
+            <a href="#" aria-label="View Northline project">
+              <div class="project-visual northline">
+                <div class="northline-card">
+                  <span>NT</span>
+                  <div class="northline-chart">
+                    <i></i><i></i><i></i><i></i><i></i>
+                  </div>
+                </div>
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3>Northline</h3>
+                  <p>Brand system &amp; digital product</p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project">
+            <a href="#" aria-label="View Aster project">
+              <div class="project-visual aster">
+                <div class="aster-mark">A</div>
+                <p>objects for<br />everyday rituals</p>
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3>Aster Objects</h3>
+                  <p>Art direction &amp; e-commerce</p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project">
+            <a href="#" aria-label="View Field Notes project">
+              <div class="project-visual field">
+                <div class="field-window">
+                  <span>FIELD / 07</span>
+                  <div class="field-sun"></div>
+                </div>
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3>Field Notes</h3>
+                  <p>Editorial platform</p>
+                </div>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-number">02</p>
+          <h2 id="about-title">About</h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-lead">
+            I turn complex ideas into clear, memorable digital experiences.
+          </p>
+          <div class="about-copy">
+            <p>
+              I’m an independent designer and developer with 8 years of experience
+              helping startups and established teams find their voice and launch
+              their best work.
+            </p>
+            <p>
+              My approach combines strategy, visual design, and thoughtful code —
+              keeping every detail connected to the idea.
+            </p>
+            <div class="skills">
+              <span>Art Direction</span>
+              <span>Brand Identity</span>
+              <span>Product Design</span>
+              <span>Front-end</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <p class="section-number">03</p>
+        <div>
+          <p class="eyebrow"><span></span> Start a conversation</p>
+          <h2 id="contact-title">Have a project in mind?</h2>
+          <a class="contact-link" href="mailto:hello@alexmorgan.design">
+            hello@alexmorgan.design <span>↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Alex Morgan</p>
+      <div>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Dribbble">Dribbble</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
